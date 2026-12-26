@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Class 10 NCERT Previous Year Question Papers</title>
+<meta name="claude:search" content="A Class 10 previous year question paper website with subject pages for Tamil, English, Mathematics, Science and Social Science. Students open each subject's source link, view or download listed PDFs and search by year. White design with blue and navy, created by R.RITHVIK.">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#12235a;--mut:#52607f;--blue:#1d5fd1;--on:#fff;--soft:#eef4fe;--line:#cbd9f3}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0b1430;--ink:#e8eeff;--mut:#a9b6d8;--blue:#7fabff;--on:#0b1430;--soft:#15224a;--line:#2c3d70}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0b1430;--ink:#e8eeff;--mut:#a9b6d8;--blue:#7fabff;--on:#0b1430;--soft:#15224a;--line:#2c3d70}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+.wrap{max-width:960px;margin:auto;padding:20px}
+nav{display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--line);padding-bottom:12px}
+a{color:var(--blue)}
+nav a{font-weight:700;text-decoration:none}
+h1{font:700 clamp(1.7rem,6vw,2.8rem)/1.2 Georgia,serif;margin:32px 0 8px}
+p{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.card{display:flex;gap:16px;align-items:center;padding:20px;border:1px solid var(--line);border-left:6px solid var(--blue);border-radius:8px;text-decoration:none;color:var(--ink);font-weight:700}
+.card:hover{background:var(--soft)}
+.icon{width:52px;height:52px;flex:none;display:grid;place-items:center;border-radius:50%;background:var(--soft);font-size:1.5rem}
+.card small{display:block;font-weight:400;color:var(--mut)}
+input{width:100%;max-width:320px;padding:12px;font:inherit;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.paper>div{min-width:0}
+.paper{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.btn{display:inline-block;padding:9px 16px;border:2px solid var(--blue);border-radius:6px;text-decoration:none;font-weight:700;margin-right:8px}
+.fill{background:var(--blue);color:var(--on)}
+.note{background:var(--soft);padding:20px;border-radius:8px;margin:20px 0}
+button.btn{font:700 1rem system-ui,sans-serif;cursor:pointer;background:var(--bg);color:var(--blue)}
+button.btn.fill{background:var(--blue);color:var(--on)}
+#box{position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column;padding:env(safe-area-inset-top,0px) 0 0}
+#box[hidden]{display:none}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:8px}
+#frame{flex:1;border:0;width:100%;background:#fff}
+footer{margin-top:48px;border-top:1px solid var(--line);color:var(--mut);padding-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#home">Home</a><span>Class 10 NCERT</span></nav>
+<main id="app"></main>
+<footer>Created by <strong>R.RITHVIK</strong></footer>
+</div>
+<div id="box" hidden><div class="bar"><button class="btn fill" id="back">Back</button><a id="direct">Blank screen? Open directly</a></div><iframe id="frame" title="Question paper"></iframe></div>
+<script>
+const T="https://cbsetamil.com/wp-content/uploads/2024/11/CBSE-Class-10-Tamil-Question-Paper-";
+const tamil=[
+[2026,"Tamil Question Paper 2026","https://drive.google.com/file/d/1r3NkP57bNHoLj4dOcziQMZG5saTIgmSt/view?usp=sharing"],
+[2026,"Tamil Question Paper with Answer Key 2026","https://cbsetamil.com/wp-content/uploads/2025/12/Claas-10-Tamil-Board-Question-Paper-with-Answer-2026.pdf"]];
+for(const y of [2025,2024,2023,2022])tamil.push([y,"Tamil Question Paper "+y+" (Re-Exam)",T+y+"_Re-Exam.pdf"],[y,"Tamil Question Paper "+y,T+y+".pdf"]);
+for(const y of [2020,2019,2018,2017,2016,2013,2012,2011])tamil.push([y,"Tamil Question Paper "+y,T+y+".pdf"]);
+const years=(sub,label)=>[2026,2025,2024,2023,2022,2021,2020,2019].map(y=>[y,label+" Question Paper "+y+" (opens the paper’s web page)",`https://oswalpublishers.com/cbse/previous-year-question-papers-class-10/${sub}/question-paper-${y}/`]);
+const social=years("social-science","Social Science").filter(p=>p[0]!==2025);
+"1_pj2pVZO0-zXV8S8J6JXEjRll4Qgvqc1 1ucbt2TaviSjaTgA0l_A_f9NFSSX-xG1Z 1TBST-Uik9a74ziJbrfRulgX1wHT2Audp 1Ym50lF-MMAV0cB1o9x0dSZPHrhOIYHxe 1J3FMC8VRt-frXcYCMRUgXZ0DhCQJarSi 1HUIM8rT9y6_WqvWs8MUkiTxnkH2Sh0Ds 1ew11RWiQFlKw1WihtmEmwG2excy-gFbj 1nzmgD6SdfudKIskV4n8XT4UH-GJHHLiP 1aSLCyAIVoOgth2G-r2UY9pH4lvEhXI5q 1Ch-58NSlKvrKr2cep0UA1Yk3g-COOMvo 1Mr97OTFBWrn9bWi0p5_uuplfN3CnQL0E 12Or3vDRoKCZFchoQOAtpUQctzf1ozrzl 1AoRngfs1LfkzLByXzKX_xpv6Y2fXXCwr 14I6zzkgw90ACa_19bdGal__OyBtmjdZm 1l_A0sR7IFulC76ehve2ZQVxUJlMxi3V2 1DjeZGkyDickYRERZAXUCQQuy2ixkZFz- 1ywHaONVhsjehWiiP7jLoWFAo5KN-Ls8c 1Pz4H4i9WQ8zTdhUldlM9HSWITHPqK_p3".split(" ").forEach((id,i)=>social.push([2025,"Social Science 2025, Set "+(Math.floor(i/3)+1)+", Subset "+(i%3+1),"https://drive.google.com/file/d/"+id+"/view"]));
+const S={
+ "tamil":{name:"Tamil",icon:"அ",src:"https://share.google/GiF8uLsAQ4S19pj2a",papers:tamil},
+ "english":{name:"English",icon:"Aa",src:"https://share.google/EcrImhdTuJU5EJYCF",papers:years("english","English")},
+ "mathematics":{name:"Mathematics",icon:"π",src:"https://share.google/sgAp97WrDBTfOYYHH",papers:years("maths","Maths")},
+ "science":{name:"Science",icon:"🔬",src:"https://share.google/1oL1NvshjFBTUoKHy",papers:years("science","Science")},
+ "social-science":{name:"Social Science",icon:"🌍",src:"https://share.google/I8cdsiFj0Jtqbp0YN",papers:social}
+};
+const app=document.getElementById("app");
+const esc=t=>String(t).replace(/[&<>"]/g,c=>"&#"+c.charCodeAt(0)+";");
+// Google Drive share links need a different address to download directly
+const dl=u=>{const m=u.match(/drive\.google\.com\/file\/d\/([\w-]+)/);return m?"https://drive.google.com/uc?export=download&id="+m[1]:u};
+function list(s,q){
+ if(!s.papers.length)return `<div class="note"><strong>PDFs could not be loaded from this source yet.</strong><p>Open the source link to see the ${s.name} papers there.</p><a class="btn fill" href="${s.src}">Open ${s.name} source</a></div>`;
+ const r=s.papers.filter(p=>String(p[0]).includes(q)).sort((a,b)=>b[0]-a[0]);
+ return r.map(([y,f,u])=>{const pdf=/\.pdf$|drive\.google/.test(u);return `<div class="paper"><div><strong>${s.name} – ${y}</strong><br><small>${esc(f)}</small></div><div><button class="btn fill" data-u="${esc(u)}">${pdf?"View PDF":"Open year page"}</button>${pdf?`<a class="btn" href="${esc(dl(u))}" download>Download PDF</a>`:""}</div></div>`}).join("")||`<p class="note">No paper for that year. Clear the search to see all years.</p>`;
+}
+// Address that can be shown inside this page
+const inside=u=>{const m=u.match(/drive\.google\.com\/file\/d\/([\w-]+)/);if(m)return"https://drive.google.com/file/d/"+m[1]+"/preview";return/\.pdf$/.test(u)?"https://docs.google.com/gview?embedded=true&url="+encodeURIComponent(u):u};
+const box=document.getElementById("box"),frame=document.getElementById("frame");
+function shut(){box.hidden=true;frame.src="about:blank"}
+document.getElementById("back").onclick=shut;
+app.onclick=e=>{const b=e.target.closest("[data-u]");if(!b)return;frame.src=inside(b.dataset.u);document.getElementById("direct").href=b.dataset.u;box.hidden=false};
+function show(){
+ shut();
+ const s=S[location.hash.slice(1)];
+ if(!s){
+  app.innerHTML=`<h1>CLASS 10 – PREVIOUS YEAR QUESTION PAPERS</h1><p>Access and download previous year question papers subject-wise.</p><div class="grid">`+Object.entries(S).map(([k,v])=>`<a class="card" href="#${k}"><span class="icon">${v.icon}</span><span>${v.name.toUpperCase()}<small>View question papers</small></span></a>`).join("")+`</div>`;
+ }else{
+  app.innerHTML=`<h1>${s.name} question papers</h1><label for="q">Search by year</label><br><input id="q" inputmode="numeric" placeholder="Example: 2025"><div id="list">${list(s,"")}</div>`;
+  document.getElementById("q").oninput=e=>document.getElementById("list").innerHTML=list(s,e.target.value.trim());
+ }
+ scrollTo(0,0);
+}
+addEventListener("hashchange",show);show();
+</script>
+</body>
+</html>
